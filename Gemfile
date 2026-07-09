@@ -38,7 +38,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 2.0"
 
 # State machines for domain lifecycles [https://github.com/aasm/aasm]
-gem "aasm", "~> 5.5"
+gem "aasm", "~> 6.0"
 
 # ISO 3166 country data (names, alpha-2, dial codes) for the guest address +
 # phone pickers [https://github.com/countries/countries]
